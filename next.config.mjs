@@ -1,6 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
+  // Allow server-side Node.js built-ins (fs, path, etc.) in API routes
+  serverExternalPackages: ["nodemailer", "node-cron"],
 };
 
 export default nextConfig;
